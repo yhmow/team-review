@@ -1,0 +1,1 @@
+document.querySelectorAll(`[data-name-form]`).forEach(e=>e.addEventListener(`submit`,t=>{t.preventDefault();let n=e.querySelector(`input`)?.value.trim()??``;try{n?sessionStorage.setItem(`od-business-name`,n):sessionStorage.removeItem(`od-business-name`)}catch{}window.location.href=`/team-review/preview/`}));

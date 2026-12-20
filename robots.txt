@@ -1,0 +1,3 @@
+# Preview only: keep every search engine out until launch.
+User-agent: *
+Disallow: /
